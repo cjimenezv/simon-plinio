@@ -1,0 +1,5 @@
+#pymssql  # Quita esta o comenta si ya no la usarás
+psycopg2-binary # Añade esta es la de PostgresQL
+python-dotenv
+Flask
+twilio
